@@ -1,6 +1,8 @@
 ## Open Graph protocol · Independent study guide
 
-[Open teaching example in Thompson Axiomata WebVOWL](https://webvowl.thompsonaxiomata.com/#ogp-example) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/ogp/) · [Publisher resource](https://ogp.me/)
+[Explore Open Graph protocol in WebVOWL](https://webvowl.thompsonaxiomata.com/#ogp-official) · [Teaching example in WebVOWL](https://webvowl.thompsonaxiomata.com/#ogp-example) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/ogp/) · [Publisher resource](https://ogp.me/)
+
+Namespace snapshot · Open Graph protocol contributors. Identifier and relationship diagram of the public RDF namespace. The publisher defines properties without explicit class declarations. [Publisher source](https://ogp.me/ns/ogp.me.ttl)
 
 Inspect the title, image, type and canonical URL a page supplies for a social preview.
 
