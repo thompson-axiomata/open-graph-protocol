@@ -1,8 +1,12 @@
-## Open Graph protocol · Independent study guide
+## <img src="axiomata/mark.svg" width="26" alt="Thompson Axiomata logo"> Open Graph protocol · Independent study guide
 
 [Explore Open Graph protocol in WebVOWL](https://webvowl.thompsonaxiomata.com/#ogp-official) · [Teaching example in WebVOWL](https://webvowl.thompsonaxiomata.com/#ogp-example) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/ogp/) · [Publisher resource](https://ogp.me/)
 
 Namespace snapshot · Open Graph protocol contributors. Identifier and relationship diagram of the public RDF namespace. The publisher defines properties without explicit class declarations. [Publisher source](https://ogp.me/ns/ogp.me.ttl)
+
+<a href="axiomata/ontology-map.svg"><img src="axiomata/ontology-map.svg" alt="Open Graph Protocol architecture: required, optional, structured media, early terms"></a>
+
+**[About this map](axiomata/README.md)**
 
 <p align="center"><a href="https://thompson-axiomata.github.io/open-graph-protocol/"><img src="https://raw.githubusercontent.com/thompson-axiomata/open-graph-protocol/axiomata-docs/webvowl.png" width="860" alt="WebVOWL graph of Open Graph protocol, vocabulary"></a></p>
 
