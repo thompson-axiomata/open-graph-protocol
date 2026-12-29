@@ -14,7 +14,7 @@ flowchart LR
 
 *Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
 
-This personal fork follows [meta/open-graph-protocol](https://github.com/meta/open-graph-protocol) at [`718f79b080`](https://github.com/meta/open-graph-protocol/commit/718f79b0806ec0270d19d6943a01fa733fe9b898). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
+This Thompson Axiomata fork follows [meta/open-graph-protocol](https://github.com/meta/open-graph-protocol) at [`718f79b080`](https://github.com/meta/open-graph-protocol/commit/718f79b0806ec0270d19d6943a01fa733fe9b898). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
 
 ---
 
