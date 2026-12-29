@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1758 976" role="img" aria-labelledby="t d" font-family="Roboto, Segoe UI, Helvetica, Arial, sans-serif">
+<!-- Thompson Axiomata LLC — Brent Alexander Thompson -->
+<title id="t">Open Graph Protocol architecture</title>
+<desc id="d">Required: Identity, Preview image; Optional: Page details, Media; Structured media: Image details, Video details, Audio details; Early terms: Place and contact, Product codes</desc>
+<defs><marker id="s" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#0c2946"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#b45f2a"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="46" y="66" font-size="34" font-weight="700" fill="#0c2946">Open Graph Protocol</text>
+<text x="46" y="98" font-size="17" fill="#4c5d69">Page tags that turn a link into a rich preview</text>
+<text x="46" y="126" font-size="14" fill="#008881" font-weight="700">36 properties</text>
+<g transform="translate(1648.0 36)"><path fill="#008881" d="M32 5 2 56.96 32 39.64Z"/><path fill="#0c2946" d="M32 5 62 56.96 32 39.64Z"/><path fill="#23617a" d="M2 56.96 62 56.96 32 39.64Z"/></g>
+<rect x="24" y="176.0" width="1710.0" height="152.0" rx="16" fill="#e8edf3"/><rect x="24" y="176.0" width="6" height="152.0" rx="3" fill="#0c2946"/>
+<text x="46.0" y="210.0" font-size="18" fill="#0c2946" font-weight="700">Required</text>
+<text x="46.0" y="233.0" font-size="13" fill="#4c5d69" font-weight="400">Every page needs these four</text>
+<rect x="24" y="354.0" width="1710.0" height="152.0" rx="16" fill="#e6f0f4"/><rect x="24" y="354.0" width="6" height="152.0" rx="3" fill="#23617a"/>
+<text x="46.0" y="388.0" font-size="18" fill="#23617a" font-weight="700">Optional</text>
+<text x="46.0" y="411.0" font-size="13" fill="#4c5d69" font-weight="400">More about the page</text>
+<rect x="24" y="532.0" width="1710.0" height="152.0" rx="16" fill="#e2f3f1"/><rect x="24" y="532.0" width="6" height="152.0" rx="3" fill="#008881"/>
+<text x="46.0" y="566.0" font-size="18" fill="#008881" font-weight="700">Structured media</text>
+<text x="46.0" y="589.0" font-size="13" fill="#4c5d69" font-weight="400">Details of each file</text>
+<rect x="24" y="710.0" width="1710.0" height="152.0" rx="16" fill="#f8efe5"/><rect x="24" y="710.0" width="6" height="152.0" rx="3" fill="#9a5a1e"/>
+<text x="46.0" y="744.0" font-size="18" fill="#9a5a1e" font-weight="700">Early terms</text>
+<text x="46.0" y="767.0" font-size="13" fill="#4c5d69" font-weight="400">Contact, place and product</text>
+<text x="46.0" y="785.0" font-size="13" fill="#4c5d69" font-weight="400">codes</text>
+<rect x="691.0" y="196.0" width="236" height="112" rx="10" fill="#fff" stroke="#0c2946" stroke-width="1.4"/><path d="M691.0 206.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#0c2946"/>
+<text x="703.0" y="219.0" font-size="15" fill="#fff" font-weight="700">Identity</text>
+<text x="915.0" y="219.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">3</text>
+<text x="703.0" y="250.0" font-size="13.5" fill="#19242d" >og:url</text>
+<text x="703.0" y="271.0" font-size="13.5" fill="#19242d" >og:type</text>
+<text x="703.0" y="292.0" font-size="13.5" fill="#19242d" >og:title</text>
+<rect x="1057.0" y="196.0" width="236" height="112" rx="10" fill="#fff" stroke="#0c2946" stroke-width="1.4"/><path d="M1057.0 206.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#0c2946"/>
+<text x="1069.0" y="219.0" font-size="15" fill="#fff" font-weight="700">Preview image</text>
+<text x="1281.0" y="219.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">1</text>
+<text x="1069.0" y="250.0" font-size="13.5" fill="#19242d" >og:image</text>
+<rect x="691.0" y="374.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M691.0 384.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="703.0" y="397.0" font-size="15" fill="#fff" font-weight="700">Page details</text>
+<text x="915.0" y="397.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">4</text>
+<text x="703.0" y="428.0" font-size="13.5" fill="#19242d" >og:locale</text>
+<text x="703.0" y="449.0" font-size="13.5" fill="#19242d" >og:site_name</text>
+<text x="703.0" y="470.0" font-size="13.5" fill="#19242d" >og:determiner</text>
+<rect x="1057.0" y="374.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M1057.0 384.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="1069.0" y="397.0" font-size="15" fill="#fff" font-weight="700">Media</text>
+<text x="1281.0" y="397.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">2</text>
+<text x="1069.0" y="428.0" font-size="13.5" fill="#19242d" >og:video</text>
+<text x="1069.0" y="449.0" font-size="13.5" fill="#19242d" >og:audio</text>
+<rect x="508.0" y="552.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M508.0 562.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="520.0" y="575.0" font-size="15" fill="#fff" font-weight="700">Image details</text>
+<text x="732.0" y="575.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">5</text>
+<text x="520.0" y="606.0" font-size="13.5" fill="#19242d" >og:image:alt</text>
+<text x="520.0" y="627.0" font-size="13.5" fill="#19242d" >og:image:type</text>
+<text x="520.0" y="648.0" font-size="13.5" fill="#19242d" >og:image:width</text>
+<rect x="874.0" y="552.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M874.0 562.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="886.0" y="575.0" font-size="15" fill="#fff" font-weight="700">Video details</text>
+<text x="1098.0" y="575.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">4</text>
+<text x="886.0" y="606.0" font-size="13.5" fill="#19242d" >og:video:type</text>
+<text x="886.0" y="627.0" font-size="13.5" fill="#19242d" >og:video:width</text>
+<text x="886.0" y="648.0" font-size="13.5" fill="#19242d" >og:video:height</text>
+<rect x="1240.0" y="552.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M1240.0 562.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="1252.0" y="575.0" font-size="15" fill="#fff" font-weight="700">Audio details</text>
+<text x="1464.0" y="575.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">5</text>
+<text x="1252.0" y="606.0" font-size="13.5" fill="#19242d" >og:audio:type</text>
+<text x="1252.0" y="627.0" font-size="13.5" fill="#19242d" >og:audio:title</text>
+<text x="1252.0" y="648.0" font-size="13.5" fill="#19242d" >og:audio:album</text>
+<rect x="691.0" y="730.0" width="236" height="112" rx="10" fill="#fff" stroke="#9a5a1e" stroke-width="1.4"/><path d="M691.0 740.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#9a5a1e"/>
+<text x="703.0" y="753.0" font-size="15" fill="#fff" font-weight="700">Place and contact</text>
+<text x="915.0" y="753.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">10</text>
+<text x="703.0" y="784.0" font-size="13.5" fill="#19242d" >og:email</text>
+<text x="703.0" y="805.0" font-size="13.5" fill="#19242d" >og:region</text>
+<text x="703.0" y="826.0" font-size="13.5" fill="#19242d" >og:street</text>
+<rect x="1057.0" y="730.0" width="236" height="112" rx="10" fill="#fff" stroke="#9a5a1e" stroke-width="1.4"/><path d="M1057.0 740.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#9a5a1e"/>
+<text x="1069.0" y="753.0" font-size="15" fill="#fff" font-weight="700">Product codes</text>
+<text x="1281.0" y="753.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">2</text>
+<text x="1069.0" y="784.0" font-size="13.5" fill="#19242d" >og:upc</text>
+<text x="1069.0" y="805.0" font-size="13.5" fill="#19242d" >og:isbn</text>
+<text x="46.0" y="900.0" font-size="13" fill="#19242d" font-weight="700">How to read it</text>
+<text x="156.0" y="900.0" font-size="13" fill="#4c5d69" >Numbers count properties.</text>
+<path d="M24 920.0h1710.0" stroke="#dce3eb"/>
+<text x="46.0" y="948.0" font-size="13" fill="#4c5d69" >Source: Open Graph namespace file, repository copy</text>
+<text x="1712.0" y="948.0" font-size="13" fill="#4c5d69" text-anchor="end">Figure by Brent Alexander Thompson · Thompson Axiomata LLC · thompsonaxiomata.com/atlas</text>
+</svg>
